@@ -5,10 +5,22 @@ function Navbar() {
     <header className="nav-container">
 
       <div className="brand-group">
-        <div className="logo-box">
-          <span style={{ color: "white", fontSize: "10px", textAlign: "center" }}>
-            OJAS
-          </span>
+        <div className="logo-box" style={{
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center"
+  }}
+>
+            <img
+                src="/img/logo.png"
+                alt="Ojas Logo"
+                style={{
+                    width: "38px",
+                    height: "46px",
+                    borderRadius: "2px",
+                    transition: "transform 0.3s ease"
+                }}
+            />    
         </div>
 
         <span className="brand-name">Ojas Collection</span>
@@ -50,6 +62,24 @@ function Navbar() {
           }
         >
           Inventory
+        </NavLink>
+
+        <NavLink
+          to="/ManagerDashboard"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
+          Manager Dashboard
+        </NavLink>
+
+        <NavLink
+          to="/ManagerLogin"
+          className={({ isActive }) =>
+            isActive ? "nav-link active" : "nav-link"
+          }
+        >
+          Manager Login
         </NavLink>
 
         <NavLink

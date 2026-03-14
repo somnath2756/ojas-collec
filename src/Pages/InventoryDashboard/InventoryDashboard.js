@@ -31,8 +31,8 @@ const InventoryDashboard = () => {
         <span className="brand-name-small">Admin Panel</span>
       </div>
       <nav className="sidebar-nav">
-        <div className="nav-item active"><LayoutDashboard size={20}/> Dashboard</div>
-        <div className="nav-item"><Package size={20}/> Inventory</div>
+        <div className="nav-item"><LayoutDashboard size={20}/> Dashboard</div>
+        <div className="nav-item active"><Package size={20}/> Inventory</div>
         <div className="nav-item"><QrCode size={20}/> QR Manager</div>
       </nav>
       <div className="sidebar-footer">

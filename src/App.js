@@ -10,6 +10,8 @@ import Admin from "./Pages/AdminLogin/AdminLogin";
 import { Import } from "lucide-react";
 import InventoryDashboard from "./Pages/InventoryDashboard/InventoryDashboard";
 import AddProduct from "./Pages/InventoryDashboard/AddProduct";
+import ManagerDashboard from "./Pages/ManagerDashboard/ManagerDashboard";
+import ManagerLogin from "./Pages/ManagerDashboard/ManagerLogin";
 
 function App() {
   return (
@@ -26,6 +28,8 @@ function App() {
           <Route path="admin" element={<Admin />} />
           <Route path="inventory" element={<InventoryDashboard />} />
           <Route path="AddProduct" element={<AddProduct />} />
+          <Route path="ManagerDashboard" element={<ManagerDashboard />} />
+          <Route path="ManagerLogin" element={<ManagerLogin />} />
         </Route>
 
       </Routes>
