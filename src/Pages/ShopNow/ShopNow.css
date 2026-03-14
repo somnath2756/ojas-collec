@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap');
+:root {
+  --ojas-teal: #2D544E;
+  --ojas-rust: #BE3A2B;
+  --ojas-bg: #F9F7F2;
+  --ojas-text-muted: #555555;
+  --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Header matching your photo with Fixed & Smooth effects */
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%; /* Reduced padding slightly for fixed look */
+  background: rgba(255, 255, 255, 0.98); /* Slight transparency for elegance */
+  
+  /* Fixed Position & Shadow */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Soft, professional shadow */
+  
+  /* Smooth Slide-in Animation */
+  animation: slideInDown 0.8s ease-out;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Ensure the rest of the page doesn't hide under the fixed navbar */
+body {
+  padding-top: 80px; 
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.logo-box {
+  background-color: var(--ojas-rust);
+  width: 38px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+
+/* Small hover effect for the logo */
+.brand-group:hover .logo-box {
+  transform: translateY(-2px);
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--ojas-teal);
+  letter-spacing: 0.5px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--ojas-text-muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Smooth Underline Animation for Nav Links */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1.5px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--ojas-teal);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: var(--ojas-teal);
+}
+
+.contact-button {
+  background-color: var(--ojas-teal);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 2px; /* Sharper edges match the professional photo */
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(45, 84, 78, 0.2);
+}
+
+.contact-button:hover {
+  background-color: #1e3a36;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(45, 84, 78, 0.3);
+}
+
+/* Keyframes for the Entrance Animation */
+@keyframes slideInDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Mobile Responsiveness for Navbar */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none; /* Usually replaced with a hamburger menu */
+  }
+  .nav-container {
+    padding: 15px 5%;
+  }
+}
+
+
+/* THEME COLORS */
+:root {
+  --ojas-teal: #2D544E;
+  --ojas-rust: #BE3A2B;
+  --ojas-body-bg: #F9F7F2; /* Exact color you requested */
+  --ojas-text-muted: #555555;
+}
+
+.shop-page {
+  background-color: var(--ojas-body-bg) !important;
+  min-height: 100vh;
+}
+
+/* --- SIDEBAR STYLE --- */
+.sidebar-section {
+  background-color: transparent;
+}
+
+.filter-heading {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.5rem !important;
+  color: var(--ojas-teal);
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e2ded5;
+  padding-bottom: 10px;
+}
+
+.filter-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: var(--ojas-text-muted);
+  cursor: pointer;
+}
+
+/* Custom Checkbox/Radio Styling to fight Bootstrap defaults */
+.ojas-check, .ojas-radio {
+  width: 16px;
+  height: 16px;
+  margin-right: 12px !important;
+  accent-color: var(--ojas-teal);
+  cursor: pointer;
+}
+
+/* --- MAIN CONTENT STYLE --- */
+.main-page-title {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 2.8rem !important;
+  color: var(--ojas-teal);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* --- PRODUCT CARD --- */
+.ojas-card {
+  background: white !important;
+  padding: 15px !important;
+  border-radius: 0 !important; /* Sharp edges for high-end look */
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03) !important;
+}
+
+.ojas-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08) !important;
+}
+
+.img-frame {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.ojas-card:hover .img-frame img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif !important;
+  font-size: 1.25rem !important;
+  color: var(--ojas-teal);
+  margin-bottom: 8px;
+}
+
+.card-price {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.add-btn {
+  background-color: transparent;
+  border: 1px solid var(--ojas-teal);
+  color: var(--ojas-teal);
+  width: 100%;
+  padding: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background-color: var(--ojas-teal);
+  color: white;
+}
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 991px) {
+  .main-page-title {
+    font-size: 2rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .sidebar-section {
+    padding-bottom: 0 !important;
+  }
+  
+  .filter-heading {
+    font-size: 1.2rem !important;
+  }
+
+  /* Adjusts the 2x2 grid on mobile specifically */
+  .ojas-product-grid > div {
+    width: 50% !important;
+    padding: 10px !important;
+  }
+
+  .main-page-title {
+    font-size: 1.5rem !important;
+    margin-top: 20px;
+  }
+}

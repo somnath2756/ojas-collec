@@ -1,0 +1,82 @@
+.add-product-page {
+  background-color: #F9F7F2 !important; /* Body color from your photo */
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #2D544E;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.form-container-card {
+  background: white;
+  padding: 40px;
+  border-radius: 4px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+}
+
+.form-heading {
+  font-family: 'Playfair Display', serif;
+  color: #2D544E;
+  font-size: 2.2rem;
+}
+
+.ojas-field {
+  border: 1px solid #e2ded5 !important;
+  border-radius: 2px !important;
+  padding: 12px !important;
+  background-color: #fff !important;
+}
+
+.ojas-field:focus {
+  border-color: #2D544E !important;
+  box-shadow: 0 0 0 4px rgba(45, 84, 78, 0.05) !important;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.image-upload-area {
+  border: 2px dashed #e2ded5;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.upload-placeholder {
+  color: #2D544E;
+  opacity: 0.5;
+}
+
+.add-submit-btn {
+  width: 100%;
+  background-color: #2D544E; /* Brand Teal */
+  color: white;
+  border: none;
+  padding: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.add-submit-btn:hover {
+  background-color: #1e3a36;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(45, 84, 78, 0.2);
+}

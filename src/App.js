@@ -1,24 +1,36 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import MainLayout from "./layout/MainLayout";
+
+import Collections from "./Pages/Collections/Collection";
+import ShopNow from "./Pages/ShopNow/ShopNow";
+import About from "./Pages/About";
+import Diaries from "./Pages/Diaries";
+import Admin from "./Pages/AdminLogin/AdminLogin";
+import { Import } from "lucide-react";
+import InventoryDashboard from "./Pages/InventoryDashboard/InventoryDashboard";
+import AddProduct from "./Pages/InventoryDashboard/AddProduct";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+
+      <Routes>
+
+        <Route path="/" element={<MainLayout />}>
+
+          <Route index element={<Collections />} />
+          <Route path="shop" element={<ShopNow />} />
+          <Route path="about" element={<About />} />
+          <Route path="diaries" element={<Diaries />} />
+          <Route path="admin" element={<Admin />} />
+          <Route path="inventory" element={<InventoryDashboard />} />
+          <Route path="AddProduct" element={<AddProduct />} />
+        </Route>
+
+      </Routes>
+
+    </BrowserRouter>
   );
 }
 
